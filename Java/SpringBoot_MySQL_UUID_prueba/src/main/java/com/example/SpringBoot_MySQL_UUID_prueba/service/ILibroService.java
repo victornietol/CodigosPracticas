@@ -9,7 +9,7 @@ import java.util.UUID;
 public interface ILibroService {
     List<LibroModel> getAll();
     LibroModel findById(UUID uuid);
-    LibroModel findByTitulo(String autor);
+    LibroModel findByTitulo(String titulo);
     LibroModel create(LibroDTO libro);
     void deleteByTitulo(String titulo);
     void deleteByUuid(UUID uuid);
